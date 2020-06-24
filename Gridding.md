@@ -1,1 +1,1 @@
-Gridding
+PRAGA uses the spatial interpolation and geostatistics functions contained in the [agrolib interpolation library](https://github.com/ARPA-SIMC/PRAGA/tree/master/agrolib/interpolation).
