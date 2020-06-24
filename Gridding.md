@@ -1,1 +1,3 @@
-PRAGA uses the spatial interpolation and geostatistics functions contained in the [agrolib interpolation library](https://github.com/ARPA-SIMC/PRAGA/tree/master/agrolib/interpolation).
+PRAGA uses the spatial interpolation and geostatistics functions contained in the [agrolib interpolation library](https://github.com/ARPA-SIMC/PRAGA/tree/master/agrolib/interpolation). A detailed description of the algorithms with an interpolation error evaluation for temperature and precipitation are described here:
+
+Antolini, G., Auteri, L., Pavan, V., Tomei, F., Tomozeiu, R., & Marletto, V. (2016). A daily high-resolution gridded climatic data set for Emilia-Romagna, Italy, during 1961-2010. International Journal of Climatology, 36(4), 1970–1986. https://doi.org/10.1002/joc.4473
