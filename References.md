@@ -1,0 +1,5 @@
+Antolini, G., & Tomei, F. (2006). PRAGA - Programma di analisi e gestione di dati agrometeorologici. Atti Del Convegno AIAM.
+
+Antolini, G., Auteri, L., Pavan, V., Tomei, F., Tomozeiu, R., & Marletto, V. (2016). A daily high-resolution gridded climatic data set for Emilia-Romagna, Italy, during 1961-2010. International Journal of Climatology, 36(4), 1970–1986. https://doi.org/10.1002/joc.4473
+
+Pavan, V., Antolini, G., Barbiero, R., Berni, N., Brunier, F., Cacciamani, C., Cagnati, A., Cazzuli, O., Cicogna, A., De Luigi, C., Di Carlo, E., Francioni, M., Maraldo, L., Marigo, G., Micheletti, S., Onorato, L., Panettieri, E., Pellegrini, U., Pelosini, R., … Torrigiani Malaspina, T. (2019). High resolution climate precipitation analysis for north-central Italy, 1961–2015. Climate Dynamics, 52(5–6), 3435–3453. https://doi.org/10.1007/s00382-018-4337-6
