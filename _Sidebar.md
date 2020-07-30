@@ -4,6 +4,8 @@
 
 # [Compilation](https://github.com/ARPA-SIMC/PRAGA/wiki/Compilation)
 
+# [Running](https://github.com/ARPA-SIMC/PRAGA/wiki/Running)
+
 # [Data types and management](https://github.com/ARPA-SIMC/PRAGA/wiki/Data-types-and-management)
 
 # [Gridding](https://github.com/ARPA-SIMC/PRAGA/wiki/Gridding)
