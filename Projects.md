@@ -1,5 +1,7 @@
 Projects are collections of data, options and parameters and are a useful way to handle with different data sources. A project is physically a .ini file containing several information on data sources and paths. In the following an example of project .ini file:
 
+***
+
 [settings]
 parameters_file=./SETTINGS/parameters.ini
 log_file=logERG5.txt
