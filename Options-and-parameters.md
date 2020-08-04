@@ -1,7 +1,8 @@
 PRAGA options and parameters are stored in the .ini file which is specified as `parameters_file` in the [project](https://github.com/ARPA-SIMC/PRAGA/wiki/Projects) file.
 
 
-General options and parameters are editable by selecting Settings-->Parameters. 
+## General options and parameters 
+Editable from Settings-->Parameters. 
 * Quality
   * reference height for quality control: elevation (m asl) used as reference when using climatological values for quality control
   * difference in temperature in climatological control (suspect value): used by climatological quality control to mark as suspect data when comparing neighboring stations 
