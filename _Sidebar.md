@@ -12,5 +12,6 @@
 # [Gridding](https://github.com/ARPA-SIMC/PRAGA/wiki/Gridding)
 
 # [Options and parameters](https://github.com/ARPA-SIMC/PRAGA/wiki/Options-and-parameters)
+* ## [General](https://github.com/ARPA-SIMC/PRAGA/wiki/Shell-commands)
 
 # [References](https://github.com/ARPA-SIMC/PRAGA/wiki/References) 
