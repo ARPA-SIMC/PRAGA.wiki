@@ -9,6 +9,8 @@
 
 # [Data types and management](https://github.com/ARPA-SIMC/PRAGA/wiki/Data-types-and-management)
 
+# [Projects](https://github.com/ARPA-SIMC/PRAGA/wiki/Projects)
+
 # [Gridding](https://github.com/ARPA-SIMC/PRAGA/wiki/Gridding)
 
 # [References](https://github.com/ARPA-SIMC/PRAGA/wiki/References) 
