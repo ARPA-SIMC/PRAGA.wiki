@@ -12,4 +12,4 @@ The main information included in a XML grid file are the following:
 * __tablehourly__: same as above for hourly data.
 
 
-PRAGA contains several function to interpolate point data to grid (gridding), using spatial interpolation specifically devised for each variable. See [Gridding](https://github.com/ARPA-SIMC/PRAGA/wiki/Gridding) for a more detailed documentation.
+PRAGA contains several function to interpolate point data to grid (gridding), using spatial interpolation specifically devised for each variable. See [Gridding](https://github.com/ARPA-SIMC/PRAGA/wiki/Gridding) for a scientific documentation.
