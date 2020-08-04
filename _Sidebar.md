@@ -13,4 +13,6 @@
 
 # [Gridding](https://github.com/ARPA-SIMC/PRAGA/wiki/Gridding)
 
+# [Options and parameters](https://github.com/ARPA-SIMC/PRAGA/wiki/Options-and-parameters)
+
 # [References](https://github.com/ARPA-SIMC/PRAGA/wiki/References) 
