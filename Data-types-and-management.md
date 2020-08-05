@@ -1,7 +1,7 @@
 PRAGA supports two main meteorological data types: point data and gridded data. Several gridding procedures are included for interpolating point data to gridded datasets. Point and gridded data share climatological analysis tools and most of the statistics tools. Two data frequencies are currently supported: hourly and daily. 
 
 
-In Praga distribution [data folder](https://github.com/ARPA-SIMC/PRAGA/tree/master/DATA/) examples are available to test point data, gridded data and [[Projects]].
+In Praga distribution [data folder](https://github.com/ARPA-SIMC/PRAGA/tree/master/DATA/) examples of DEM, point data DB, grid data XML files, interpolation proxy maps and [[Projects]] are available for testing.
 
 # Meteo data
 
