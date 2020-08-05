@@ -6,7 +6,9 @@ In Praga distribution [data folder](https://github.com/ARPA-SIMC/PRAGA/tree/mast
 # Meteo data
 
 ## Point data
-Point data are locally stored in SQLite databases. You can create new point databases using the template `/DATA/TEMPLATE/template_meteo.db`. Point data are also downloadable from [Arkimet](https://github.com/ARPA-SIMC/arkimet) within Arpae network, by using the template `/DATA/TEMPLATE/template_meteo_arkimet.db`.
+Point data are locally stored in SQLite databases. You can create new point databases using the template `/DATA/TEMPLATE/template_meteo.db`. Station metadata are listed in the `point_properties` table, variables are described and coded in the `variable_properties` table, while data for each station are stored in separate `XXXX_Y` tables, where XXXX is the station ID and Y is the frequency code (D for daily, H for hourly data). Following these templates, you can create and populate your own database.
+
+Point data are also downloadable from [Arkimet](https://github.com/ARPA-SIMC/arkimet) within Arpae network, by using the template `/DATA/TEMPLATE/template_meteo_arkimet.db`.
 
 ## Gridded data
 Gridded data are stored in MySQL databases. Grid datasets are managed by PRAGA by using XML files, which contain information on database server, grid geometry, and data structures for each data frequency. Examples of XML file are found in the the distribution [meteogrid folder](https://github.com/ARPA-SIMC/PRAGA/tree/master/DATA/METEOGRID).  
