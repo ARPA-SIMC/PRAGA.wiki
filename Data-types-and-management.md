@@ -22,3 +22,5 @@ PRAGA contains several function to interpolate point data to grid (gridding), us
 # Geographical data
 
 ## Digital Elevation Model
+
+Praga uses Digital Elevation Model (DEM) for several meteorological analysis (e.g. gridding point data, estimating solar radiation). DEM are read by Praga as raster files (e.g. in ESRI .flt binary format) in [EPSG 32632](https://epsg.io/?q=32632)
