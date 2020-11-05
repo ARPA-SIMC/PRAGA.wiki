@@ -32,6 +32,15 @@ proj
 * Arguments:
   * projectIniName: project .ini file
 
+`download -v:(variableList) [-d1:dateIni -d2:dateFin] [-yesterday]`
+* Description: download point data in a period
+* Arguments:
+  * variableList: variables (hourly and daily) to download (separated by comma)
+  * dateini: first date
+  * dateFin: last date
+* Options:
+-yesterday: alternative option to arguments d1 and d2, to download values for yesterday
+
 `interpolationgridperiod -v:(variableList) -d1:dateIni -d2:dateFin -s:savingInterval [-a:aggregationVariables] [-r]`
 * Description: interpolate point data to grid in a period
 * Alias:
