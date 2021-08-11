@@ -1,6 +1,6 @@
 ## [Home](https://github.com/ARPA-SIMC/PRAGA/wiki)
 
-## [Compilation](https://github.com/ARPA-SIMC/PRAGA/wiki/Compilation)
+## [Compile](https://github.com/ARPA-SIMC/PRAGA/wiki/Compile)
 
 ## [Running](https://github.com/ARPA-SIMC/PRAGA/wiki/Running)
   * [Shell commands](https://github.com/ARPA-SIMC/PRAGA/wiki/Shell-commands)
