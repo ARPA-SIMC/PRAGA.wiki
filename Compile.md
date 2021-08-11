@@ -1,0 +1,6 @@
+* PRAGA uses Qt libraries (5.x or newer).
+* PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library. Compile `PRAGA/mapGraphics/MapGraphics.pro`
+* PRAGA uses [NetCDF](https://www.unidata.ucar.edu/software/netcdf) library. On Windows download and install NetCDF 4.x (32 or 64 bit version, depending on your compiler), then set Netcdf installation path (e.g `C:\Program Files\netCDF 4.7.1`) in `NC4_INSTALL_DIR` system variable 
+* finally, compile `PRAGA/makeall/makeall.pro`
+
+If you plan to use [gridded data](https://github.com/ARPA-SIMC/PRAGA/wiki/Data-types-and-management#gridded-data) you will need MySQL server and libraries. PRAGA packages come with precompiled library, but if you want to compile PRAGA from source, you may need to compile your own MySQL plugin for Qt, since newer versions do not include it anymore. To do so, download [MariaDB connector](https://downloads.mariadb.org/connector-c/) (which is much lighter than full MySQL server package) and follow the [Qt instructions](https://doc.qt.io/qt-5/sql-driver.html#qmysql). 
