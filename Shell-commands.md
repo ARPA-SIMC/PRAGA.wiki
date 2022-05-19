@@ -3,7 +3,7 @@
 
 `loaddem demFileName`
 * Description: Load a Digital Elevation Model raster file.
-* Alias:
+* Alias: 
 dem
 * Arguments:
   * demFileName: DEM filename
@@ -53,3 +53,12 @@ gridding
   * aggregationVariables: variables to aggregate (from hourly to daily) (separated by comma)
 * Options:
 -r: save raster maps
+
+`gridmonthlyvariables -v:(variableList) -d1:dateIni -d2:dateFin`
+* Description: monthly temporal aggregation for grid dataset in a period
+* Alias:
+monthlyvar
+* Arguments:
+  * variableList: variables to aggregate (separated by comma)
+  * dateini: first date
+  * dateFin: last date
