@@ -40,6 +40,7 @@ proj
   * dateFin: last date
 * Options:
 -yesterday: alternative option to arguments d1 and d2, to download values for yesterday
+-lastweek: alternative option to arguments d1 and d2, to download values for last week
 
 `interpolationgridperiod -v:(variableList) -d1:dateIni -d2:dateFin -s:savingInterval [-a:aggregationVariables] [-r]`
 * Description: interpolate point data to grid in a period
