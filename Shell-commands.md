@@ -39,8 +39,8 @@ proj
   * dateini: first date
   * dateFin: last date
 * Options:
--yesterday: alternative option to arguments d1 and d2, to download values for yesterday
--lastweek: alternative option to arguments d1 and d2, to download values for last week
+  * yesterday: alternative option to arguments d1 and d2, to download values for yesterday
+  * lastweek: alternative option to arguments d1 and d2, to download values for last week
 
 `interpolationgridperiod -v:(variableList) -d1:dateIni -d2:dateFin -s:savingInterval [-a:aggregationVariables] [-r]`
 * Description: interpolate point data to grid in a period
@@ -53,7 +53,7 @@ gridding
   * savingInterval: days interval for writing results on meteo grid DB
   * aggregationVariables: variables to aggregate (from hourly to daily) (separated by comma)
 * Options:
--r: save raster maps
+  * r: save raster maps
 
 `gridmonthlyvariables -v:(variableList) -d1:dateIni -d2:dateFin`
 * Description: monthly temporal aggregation for grid dataset in a period
