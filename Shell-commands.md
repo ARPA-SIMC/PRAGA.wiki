@@ -15,6 +15,13 @@ grid
 * Arguments:
   * XMLfileName: XML filename containing DB grid metadata
 
+`loadpoints DBfileName`
+* Description: load a meteo point DB.
+* Alias:
+point
+* Arguments:
+  * DBfileName: DB (SQLite) filename containing meteo point data.
+
 `setlogfile logFileName`
 * Description: set where to save logging information.
 * Alias:
@@ -42,7 +49,7 @@ proj
   * yesterday: alternative option to arguments d1 and d2, to download values for yesterday
   * lastweek: alternative option to arguments d1 and d2, to download values for last week
 
-`interpolationgridperiod -v:(variableList) -d1:dateIni -d2:dateFin -s:savingInterval [-a:aggregationVariables] [-r]`
+`interpolationgridperiod -v:(variableList) [-yesterday] [-lastweek] [-d1:dateIni] [-d2:dateFin] [-s:savingInterval] [-l:loadingInterval] [-a:aggregationVariables] [-r]`
 * Description: interpolate point data to grid in a period
 * Alias:
 gridding
@@ -50,7 +57,10 @@ gridding
   * variableList: variables to grid (separated by comma)
   * dateini: first date
   * dateFin: last date
-  * savingInterval: days interval for writing results on meteo grid DB
+  * yesterday: alternative way to define dateini and datefin
+  * lastweek: alternative way to define dateini and datefin
+  * savingInterval: days interval for writing results on meteo grid DB (default: 1)
+  * loadingInterval: days interval for loading input data from meteo point DB (default: all period)
   * aggregationVariables: variables to aggregate (from hourly to daily) (separated by comma)
 * Options:
   * r: save raster maps
