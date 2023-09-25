@@ -73,3 +73,16 @@ monthlyvar
   * variableList: variables to aggregate (separated by comma)
   * dateini: first date
   * dateFin: last date
+
+`gridexport -v:variable -p:outputPath -r:outputCellSize [-d1:dateIni] [-d2:dateFin] [-dp:previousDays]`
+* Description: export grid daily data to multiple raster files
+* Alias:
+gridraster
+* Arguments:
+  * variable: variable to export
+  * outputPath: output path
+  * outputCellSize: output raster resolution
+  * dateIni: first date
+  * dateFin: last date
+  * previousDays: number of previous days (with respect to yesterday)
+  
